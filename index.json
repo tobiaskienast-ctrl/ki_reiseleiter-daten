@@ -122,6 +122,23 @@
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
+      "id": "by-unterfranken",
+      "group": "Deutschland",
+      "name": "Bayern – Unterfranken (Bundesstraßen)",
+      "file": "nds-by-unterfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-unterfranken.krn",
+      "size": 108290521,
+      "km2": 1462,
+      "date": "2026-12-03T09:41",
+      "bbox": [
+        49.568,
+        9.014,
+        50.555,
+        10.83
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
+    },
+    {
       "id": "by-autobahn",
       "group": "Deutschland",
       "name": "Bayern – nur Autobahnen",
