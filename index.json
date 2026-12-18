@@ -122,6 +122,23 @@
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
+      "id": "by-wahrzeichen",
+      "group": "Deutschland",
+      "name": "Bayern – Umkreis der Wahrzeichen (Dome, hohe Kirchen, Schlösser)",
+      "file": "nds-by-wahrzeichen.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-wahrzeichen.krn",
+      "size": 242042752,
+      "km2": 3401,
+      "date": "2026-12-18T12:11",
+      "bbox": [
+        47.387,
+        9.042,
+        50.437,
+        13.663
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
+    },
+    {
       "id": "by-unterfranken",
       "group": "Deutschland",
       "name": "Bayern – Unterfranken (Bundesstraßen)",
