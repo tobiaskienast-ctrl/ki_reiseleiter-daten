@@ -20,155 +20,121 @@
       "license": "Copernicus DEM GLO-30 – © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt unter COPERNICUS durch die Europäische Union und ESA"
     },
     {
-      "id": "by-mittelfranken",
+      "id": "laser-by-mittelfranken",
       "group": "Deutschland",
-      "name": "Bayern – Mittelfranken (Bundesstraßen)",
-      "file": "nds-by-mittelfranken.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-mittelfranken.krn",
-      "size": 53299783,
-      "km2": 845,
-      "date": "2026-11-27T11:23",
+      "name": "Bayern – Mittelfranken (alles)",
+      "file": "laser-by-mittelfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-mittelfranken.krn",
+      "size": 207635368,
+      "km2": 3133,
+      "date": "2026-12-26T08:38",
       "bbox": [
-        48.873,
-        10.094,
-        49.798,
-        11.569
+        48.881,
+        10.078,
+        49.781,
+        11.596
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
-      "id": "by-niederbayern",
+      "id": "laser-by-niederbayern",
       "group": "Deutschland",
-      "name": "Bayern – Niederbayern (Bundesstraßen)",
-      "file": "nds-by-niederbayern.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-niederbayern.krn",
-      "size": 120154468,
-      "km2": 1657,
-      "date": "2026-11-26T14:24",
+      "name": "Bayern – Niederbayern (alles)",
+      "file": "laser-by-niederbayern.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-niederbayern.krn",
+      "size": 277116366,
+      "km2": 3901,
+      "date": "2026-12-26T08:38",
       "bbox": [
         48.217,
-        11.651,
-        49.15,
+        11.61,
+        49.138,
         13.817
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
-      "id": "by-oberbayern",
+      "id": "laser-by-oberbayern",
       "group": "Deutschland",
-      "name": "Bayern – Oberbayern (Bundesstraßen)",
-      "file": "nds-by-oberbayern.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-oberbayern.krn",
-      "size": 228182096,
-      "km2": 3215,
-      "date": "2026-11-26T09:43",
+      "name": "Bayern – Oberbayern (alles)",
+      "file": "laser-by-oberbayern.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-oberbayern.krn",
+      "size": 547986148,
+      "km2": 8017,
+      "date": "2026-12-26T08:38",
       "bbox": [
         47.39,
-        10.736,
-        49.069,
-        13.054
+        10.734,
+        49.079,
+        13.075
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
-      "id": "by-oberfranken",
+      "id": "laser-by-oberfranken",
       "group": "Deutschland",
-      "name": "Bayern – Oberfranken (Bundesstraßen)",
-      "file": "nds-by-oberfranken.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-oberfranken.krn",
-      "size": 111086716,
-      "km2": 1433,
-      "date": "2026-11-27T10:33",
+      "name": "Bayern – Oberfranken (alles)",
+      "file": "laser-by-oberfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-oberfranken.krn",
+      "size": 239324959,
+      "km2": 3088,
+      "date": "2026-12-26T08:38",
       "bbox": [
-        49.586,
-        10.419,
-        50.527,
+        49.595,
+        10.446,
+        50.528,
         12.272
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
-      "id": "by-oberpfalz",
+      "id": "laser-by-oberpfalz",
       "group": "Deutschland",
-      "name": "Bayern – Oberpfalz (Bundesstraßen)",
-      "file": "nds-by-oberpfalz.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-oberpfalz.krn",
-      "size": 95284090,
-      "km2": 1307,
-      "date": "2026-11-26T15:43",
+      "name": "Bayern – Oberpfalz (alles)",
+      "file": "laser-by-oberpfalz.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-oberpfalz.krn",
+      "size": 248087170,
+      "km2": 3389,
+      "date": "2026-12-26T08:38",
       "bbox": [
-        48.747,
-        11.325,
-        50.045,
-        12.867
+        48.765,
+        11.2,
+        50.047,
+        13.139
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
-      "id": "by-schwaben",
+      "id": "laser-by-schwaben",
       "group": "Deutschland",
-      "name": "Bayern – Schwaben (Bundesstraßen)",
-      "file": "nds-by-schwaben.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-schwaben.krn",
-      "size": 103858955,
-      "km2": 1617,
-      "date": "2026-11-26T06:43",
+      "name": "Bayern – Schwaben (alles)",
+      "file": "laser-by-schwaben.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-schwaben.krn",
+      "size": 307952428,
+      "km2": 4669,
+      "date": "2026-12-26T08:38",
       "bbox": [
-        47.379,
-        9.638,
-        49.002,
-        11.234
+        47.343,
+        9.598,
+        49.039,
+        11.3
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
     {
-      "id": "by-wahrzeichen",
+      "id": "laser-by-unterfranken",
       "group": "Deutschland",
-      "name": "Bayern – Umkreis der Wahrzeichen (Dome, hohe Kirchen, Schlösser)",
-      "file": "nds-by-wahrzeichen.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-wahrzeichen.krn",
-      "size": 242042752,
-      "km2": 3401,
-      "date": "2026-12-18T12:11",
+      "name": "Bayern – Unterfranken (alles)",
+      "file": "laser-by-unterfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/laser-by-unterfranken.krn",
+      "size": 257261428,
+      "km2": 3472,
+      "date": "2026-12-26T08:38",
       "bbox": [
-        47.387,
-        9.042,
-        50.437,
-        13.663
-      ],
-      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
-    },
-    {
-      "id": "by-unterfranken",
-      "group": "Deutschland",
-      "name": "Bayern – Unterfranken (Bundesstraßen)",
-      "file": "nds-by-unterfranken.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-unterfranken.krn",
-      "size": 108290521,
-      "km2": 1462,
-      "date": "2026-12-03T09:41",
-      "bbox": [
-        49.568,
-        9.014,
-        50.555,
-        10.83
-      ],
-      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
-    },
-    {
-      "id": "by-autobahn",
-      "group": "Deutschland",
-      "name": "Bayern – nur Autobahnen",
-      "file": "nds-by-autobahn.krn",
-      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-autobahn.krn",
-      "size": 341221490,
-      "km2": 5065,
-      "date": "2026-11-23T20:06",
-      "bbox": [
-        47.536,
+        49.487,
         9.0,
-        50.436,
-        13.434
+        50.555,
+        10.875
       ],
       "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0"
     },
@@ -189,6 +155,168 @@
         16.0
       ],
       "license": "Copernicus DEM GLO-30 – © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt unter COPERNICUS durch die Europäische Union und ESA"
+    },
+    {
+      "id": "by-mittelfranken",
+      "group": "Deutschland",
+      "name": "Bayern – Mittelfranken (Bundesstraßen)",
+      "file": "nds-by-mittelfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-mittelfranken.krn",
+      "size": 53299783,
+      "km2": 845,
+      "date": "2026-11-27T11:23",
+      "bbox": [
+        48.873,
+        10.094,
+        49.798,
+        11.569
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-niederbayern",
+      "group": "Deutschland",
+      "name": "Bayern – Niederbayern (Bundesstraßen)",
+      "file": "nds-by-niederbayern.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-niederbayern.krn",
+      "size": 120154468,
+      "km2": 1657,
+      "date": "2026-11-26T14:24",
+      "bbox": [
+        48.217,
+        11.651,
+        49.15,
+        13.817
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-oberbayern",
+      "group": "Deutschland",
+      "name": "Bayern – Oberbayern (Bundesstraßen)",
+      "file": "nds-by-oberbayern.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-oberbayern.krn",
+      "size": 228182096,
+      "km2": 3215,
+      "date": "2026-11-26T09:43",
+      "bbox": [
+        47.39,
+        10.736,
+        49.069,
+        13.054
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-oberfranken",
+      "group": "Deutschland",
+      "name": "Bayern – Oberfranken (Bundesstraßen)",
+      "file": "nds-by-oberfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-oberfranken.krn",
+      "size": 111086716,
+      "km2": 1433,
+      "date": "2026-11-27T10:33",
+      "bbox": [
+        49.586,
+        10.419,
+        50.527,
+        12.272
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-oberpfalz",
+      "group": "Deutschland",
+      "name": "Bayern – Oberpfalz (Bundesstraßen)",
+      "file": "nds-by-oberpfalz.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-oberpfalz.krn",
+      "size": 95284090,
+      "km2": 1307,
+      "date": "2026-11-26T15:43",
+      "bbox": [
+        48.747,
+        11.325,
+        50.045,
+        12.867
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-schwaben",
+      "group": "Deutschland",
+      "name": "Bayern – Schwaben (Bundesstraßen)",
+      "file": "nds-by-schwaben.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-schwaben.krn",
+      "size": 103858955,
+      "km2": 1617,
+      "date": "2026-11-26T06:43",
+      "bbox": [
+        47.379,
+        9.638,
+        49.002,
+        11.234
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-wahrzeichen",
+      "group": "Deutschland",
+      "name": "Bayern – Umkreis der Wahrzeichen (Dome, hohe Kirchen, Schlösser)",
+      "file": "nds-by-wahrzeichen.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-wahrzeichen.krn",
+      "size": 242042752,
+      "km2": 3401,
+      "date": "2026-12-18T12:11",
+      "bbox": [
+        47.387,
+        9.042,
+        50.437,
+        13.663
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-unterfranken",
+      "group": "Deutschland",
+      "name": "Bayern – Unterfranken (Bundesstraßen)",
+      "file": "nds-by-unterfranken.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-unterfranken.krn",
+      "size": 108290521,
+      "km2": 1462,
+      "date": "2026-12-03T09:41",
+      "bbox": [
+        49.568,
+        9.014,
+        50.555,
+        10.83
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
+    },
+    {
+      "id": "by-autobahn",
+      "group": "Deutschland",
+      "name": "Bayern – nur Autobahnen",
+      "file": "nds-by-autobahn.krn",
+      "url": "https://github.com/tobiaskienast-ctrl/ki_reiseleiter-daten/releases/download/laser/nds-by-autobahn.krn",
+      "size": 341221490,
+      "km2": 5065,
+      "date": "2026-11-23T20:06",
+      "bbox": [
+        47.536,
+        9.0,
+        50.436,
+        13.434
+      ],
+      "license": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de, CC BY 4.0",
+      "obsolete": true
     },
     {
       "id": "at-brenner",
